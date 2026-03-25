@@ -1,6 +1,5 @@
 ﻿using Minimap.Core;
 using Minimap.Markers;
-using StellarFramework;
 using UnityEngine;
 
 namespace Minimap.Extras

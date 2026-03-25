@@ -1,5 +1,4 @@
 ﻿using Minimap.Core;
-using StellarFramework;
 using UnityEngine;
 using UnityEngine.EventSystems;
 

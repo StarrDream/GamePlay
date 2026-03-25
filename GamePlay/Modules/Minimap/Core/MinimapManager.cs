@@ -2,7 +2,6 @@
 using Minimap.Extras;
 using Minimap.Interaction;
 using Minimap.Markers;
-using StellarFramework;
 using UnityEngine;
 using UnityEngine.UI;
 
